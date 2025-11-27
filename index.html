@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gesture-particles-3d</title>
+</head>
+
+<body>
+  <div id="ui-container">
+    <div class="control-group">
+      <label>Shape</label>
+      <button id="btn-heart" class="shape-btn active" data-shape="heart">Heart</button>
+      <button id="btn-flower" class="shape-btn" data-shape="flower">Flower</button>
+      <button id="btn-star" class="shape-btn" data-shape="star">Star</button>
+      <button id="btn-sphere" class="shape-btn" data-shape="sphere">Sphere</button>
+      <button id="btn-fireworks" class="shape-btn" data-shape="fireworks">Fireworks</button>
+    </div>
+    <div class="control-group">
+      <label>Color</label>
+      <input type="color" id="color-picker" value="#ff0055">
+    </div>
+  </div>
+
+  <button id="fullscreen-btn">Fullscreen</button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
